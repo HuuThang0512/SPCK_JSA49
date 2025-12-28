@@ -1,0 +1,84 @@
+{
+  "accounts": [
+    {
+      "id": "001",
+      "username": "admin",
+      "password": "123456",
+      "role": "admin",
+      "email": "admin@gmail.com"
+    },
+    {
+      "id": "002",
+      "username": "nguyenvana",
+      "password": "123456",
+      "role": "user",
+      "email": "nguyenvana@gmail.com"
+    }
+  ],
+  "products": [
+    {
+      "id": "AYQN024-3",
+      "img": "https://product.hstatic.net/200000099191/product/thiet_ke_chua_co_ten__5__01734df5c8f3431b8ee805520061b5b6_grande.jpg",
+      "name": "Quả Cầu Lông AYQN024-3 TỐC ĐỘ 76",
+      "price": "280,000₫",
+      "status": "Còn hàng",
+      "type": "Phụ kiện",
+      "brand": "Lining"
+    },
+    {
+      "id": "AYPT397-3",
+      "img": "https://product.hstatic.net/200000099191/product/badminton-racket-aypp014-1-b_164144e274ab486abe2b26f4bb03ed3a_grande.jpg",
+      "name": "Vợt Cầu Lông Calibar 300C AYPT397-3",
+      "price": "1,472,727₫",
+      "status": "Hết hàng",
+      "type": "Vợt cầu lông",
+      "brand": "Lining"
+    },
+    {
+      "id": "AYPM394-4",
+      "img": "https://product.hstatic.net/200000099191/product/aypm394-1__2_1536143102_5c99acb892474c2d9a46d13bee439c93_grande.jpg",
+      "name": "Vợt Cầu Lông 3D Calibar 200 AYPM394-4",
+      "price": "1,423,636₫",
+      "status": "Còn hàng",
+      "type": "Vợt cầu lông",
+      "brand": "Lining"
+    },
+    {
+      "id": "AYPM444-3",
+      "img": "https://product.hstatic.net/200000099191/product/aypm444-1__2_1536143201_590471f3f0e44e4ca618f17999e395b6_grande.jpg",
+      "name": "Vợt Li Ning Aeronaut 4000C AYPM444-3",
+      "price": "2,022,545₫",
+      "status": "Còn hàng",
+      "type": "Vợt cầu lông",
+      "brand": "Lining"
+    },
+    {
+      "id": "AYPT747-4",
+      "img": "https://product.hstatic.net/200000099191/product/aypp036-1-11560391905_b18a0218efdb4a7a88c54009b44c6703_grande.jpg",
+      "name": "Vợt cầu lông Li-Ning Turbo Charging 50D AYPT747-4",
+      "price": "1,718,182₫",
+      "status": "Còn hàng",
+      "type": "Vợt cầu lông",
+      "brand": "Lining"
+    },
+    {
+      "id": "P-AMJJ014-5",
+      "img": "https://product.hstatic.net/200000099191/product/amjj014-1-31534761597_2e23bfd59e164d1f978ce56c699fb2a6_grande.jpg",
+      "name": "Khăn Thể Thao P-AMJJ014-5",
+      "price": "196,364₫",
+      "status": "Còn hàng",
+      "type": "Phụ kiện",
+      "brand": "Lining"
+    },
+    {
+      "id": "AYPT395-4",
+      "img": "https://product.hstatic.net/200000099191/product/aypp036-1-11560391905_b18a0218efdb4a7a88c54009b44c6703_grande.jpg",
+      "name": "Vợt cầu lông Li-Ning Turbo Charging 50D AYPT747-4",
+      "price": "1,718,182₫",
+      "status": "Còn hàng",
+      "type": "Vợt cầu lông",
+      "brand": "Lining"
+    }
+  ]
+  
+}
